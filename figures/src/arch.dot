@@ -1,0 +1,31 @@
+digraph G {
+  graph [rankdir=TB, fontname="Inter", fontsize=14, pad=0.3, nodesep=0.5, ranksep=0.5, bgcolor="white", dpi=200, newrank=true];
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=12, color="#9a9a9a", fillcolor="#f4f4f4", fontcolor="#191919", penwidth=1.2, margin="0.18,0.10"];
+  edge [color="#666666", fontname="Inter", fontsize=10, fontcolor="#666666", penwidth=1.2];
+
+  subgraph cluster_h {
+    label=""; style="rounded"; color="#9a9a9a";
+    subgraph cluster_e0 {
+      label="E0 core (unchanged)"; labelloc=t; labeljust=l; fontsize=11; fontcolor="#666666"; style="rounded,dashed"; color="#b5b5b5";
+      loop [label="Agent loop\nE0 system prompt, word for word\ntools: bash, read_file, write_file, MCP\nends on the model's final reply"];
+    }
+    subgraph cluster_ins {
+      label="Delivery insurance (added in E3a)"; labelloc=t; labeljust=l; fontsize=11; fontcolor="#1f6fc9"; style="rounded"; color="#257de0";
+      paths [label="1. Deliverable paths\nresolved from the instruction", fillcolor="#e3eefb", color="#257de0"];
+      ckpt [label="2. Checkpoint after every tool call;\nroll back a broken write", fillcolor="#e3eefb", color="#257de0"];
+      guard [label="3. Guards: $10 spend check before each call\n(Flash prices); no new calls after deadline − 10 min", fillcolor="#e3eefb", color="#257de0"];
+      fin [label="4. Finalizer on every exit path it can reach:\nrestores the last complete checkpoint,\nor writes a placeholder if none exists", fillcolor="#e3eefb", color="#257de0"];
+      paths -> ckpt -> guard -> fin [style=dashed, color="#257de0"];
+    }
+  }
+  model [label="Gemini 3.8 Flash\n(through the model proxy)", fillcolor="#ffffff"];
+  ev [label="PLE evaluator\nrelays every request into the container", fillcolor="#ffffff"];
+  cont [label="Task container\nfiles, exec, project apps (MCP); no network", fillcolor="#ffffff"];
+
+  {rank=same; loop; paths}
+  loop -> model [label=" model calls"];
+  loop -> ev [label=" exec / files / MCP\n over WebSocket"];
+  ev -> cont;
+  loop -> ckpt [label="each tool call", color="#257de0", fontcolor="#1f6fc9", constraint=false];
+  fin -> ev [label=" restore files; done", color="#257de0", fontcolor="#1f6fc9"];
+}

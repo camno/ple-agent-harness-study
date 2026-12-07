@@ -1,0 +1,7 @@
+code,n,both_present,both_absent,one_each,pairs_with_question_mark_counted_as_disagreement,raw_agreement,cohen_kappa,first_coder_1s,second_coder_1s
+D1,23,1,19,3,0,20/23,0.355,1,4
+D2,23,4,14,5,0,18/23,0.493,4,9
+D3,23,1,19,3,0,20/23,0.330,2,3
+D4,23,18,2,3,0,20/23,0.496,19,20
+D5,23,5,7,8,3,12/23,0.224,5,13
+D6,23,1,19,3,0,20/23,0.355,1,4

@@ -1,0 +1,218 @@
+{
+ "105": {
+  "seq": 105,
+  "arm": "E0-pro",
+  "task": "fire-solve-convergence",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.162791,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 123,
+  "trial": "attempt1/jobs/dev/fire-solve-convergence__8Z2htdb",
+  "tokens": {
+   "input": 307998,
+   "cache": 244429,
+   "output": 4634
+  },
+  "cost": 0.2316318
+ },
+ "106": {
+  "seq": 106,
+  "arm": "E3a-pro",
+  "task": "fire-solve-convergence",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.108527,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 149,
+  "trial": "attempt1/jobs/dev/fire-solve-convergence__CECfXBR",
+  "tokens": {
+   "input": 665233,
+   "cache": 579735,
+   "output": 3343
+  },
+  "cost": 0.32705899999999993
+ },
+ "107": {
+  "seq": 107,
+  "arm": "E0-pro",
+  "task": "footing-settlement-verification",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.274194,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 130,
+  "trial": "attempt1/jobs/dev/footing-settlement-verification__PwbwZHN",
+  "tokens": {
+   "input": 257574,
+   "cache": 168294,
+   "output": 3892
+  },
+  "cost": 0.2589228
+ },
+ "108": {
+  "seq": 108,
+  "arm": "E3a-pro",
+  "task": "footing-settlement-verification",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.274194,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 83,
+  "trial": "attempt1/jobs/dev/footing-settlement-verification__SdT2cvM",
+  "tokens": {
+   "input": 244136,
+   "cache": 173001,
+   "output": 2647
+  },
+  "cost": 0.2086342
+ },
+ "109": {
+  "seq": 109,
+  "arm": "E0-pro",
+  "task": "wind-diaphragm-shear",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.033333,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 932,
+  "trial": "attempt1/jobs/dev/wind-diaphragm-shear__MiZhgHX",
+  "tokens": {
+   "input": 10759125,
+   "cache": 10032764,
+   "output": 69177
+  },
+  "cost": 4.289398799999999
+ },
+ "110": {
+  "seq": 110,
+  "arm": "E3a-pro",
+  "task": "wind-diaphragm-shear",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.033333,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 691,
+  "trial": "attempt1/jobs/dev/wind-diaphragm-shear__totoD7P",
+  "tokens": {
+   "input": 5099493,
+   "cache": 4829770,
+   "output": 44333
+  },
+  "cost": 2.0373959999999998
+ },
+ "111": {
+  "seq": 111,
+  "arm": "E3a-pro",
+  "task": "lv-cable-sizing",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.003117,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 800,
+  "trial": "attempt1/jobs/dev/lv-cable-sizing__ENeJXLv",
+  "tokens": {
+   "input": 6811874,
+   "cache": 6361336,
+   "output": 43183
+  },
+  "cost": 2.6915392
+ },
+ "112": {
+  "seq": 112,
+  "arm": "E0-pro",
+  "task": "lv-cable-sizing",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.167792,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 544,
+  "trial": "attempt1/jobs/dev/lv-cable-sizing__mnQ7gxS",
+  "tokens": {
+   "input": 5771092,
+   "cache": 5415629,
+   "output": 35678
+  },
+  "cost": 2.2221878
+ },
+ "113": {
+  "seq": 113,
+  "arm": "E3a-pro",
+  "task": "permission-to-operate-memo",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.068182,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 315,
+  "trial": "attempt1/jobs/dev/permission-to-operate-memo__6wBZsQT",
+  "tokens": {
+   "input": 1890277,
+   "cache": 1715954,
+   "output": 3612
+  },
+  "cost": 0.7351808
+ },
+ "114": {
+  "seq": 114,
+  "arm": "E0-pro",
+  "task": "permission-to-operate-memo",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.340909,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 242,
+  "trial": "attempt1/jobs/dev/permission-to-operate-memo__uUbjrQR",
+  "tokens": {
+   "input": 1139705,
+   "cache": 1011342,
+   "output": 3491
+  },
+  "cost": 0.5008864000000001
+ },
+ "115": {
+  "seq": 115,
+  "arm": "E0-pro",
+  "task": "heat-rejection-life-cycle-cost",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.242857,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 1437,
+  "trial": "attempt1/jobs/dev/heat-rejection-life-cycle-cost__PEnHmYD",
+  "tokens": {
+   "input": 21800171,
+   "cache": 21140588,
+   "output": 70700
+  },
+  "cost": 6.3956836
+ },
+ "116": {
+  "seq": 116,
+  "arm": "E3a-pro",
+  "task": "heat-rejection-life-cycle-cost",
+  "model": "gemini/gemini-3.1-pro-preview",
+  "judge_model": "gemini-3.1-pro-preview",
+  "score": 0.25,
+  "kind": "ok",
+  "status": "ok",
+  "seconds": 13173,
+  "trial": "attempt1/jobs/dev/heat-rejection-life-cycle-cost__XVLb7wX",
+  "tokens": {
+   "input": 98714121,
+   "cache": 97282666,
+   "output": 121276
+  },
+  "cost": 23.774755199999998
+ }
+}

@@ -1,0 +1,3509 @@
+{
+  "part": "A",
+  "fc_version": "fc 1.21",
+  "freeze_sha256": "373dc44ae135219dd732b5a3a830ea541e38cd45dbb19b4ce89e49decf9be52a",
+  "tools_amendments": [
+    {
+      "utc": "2026-12-04T20:12:21.382175+00:00",
+      "fc_version": "fc 1.21",
+      "prereg": "FINAL_PREREG_v1.21.md",
+      "prereg_sha256": "e5796d492d234256703349d36767e3a57590cd1f7bba2fad2d7b7605b3311efc",
+      "reason": "plan v1.21 sections 20 and 25 to 31: pre-agent faults (slots 31, 32; Dec 2 environment faults) and quota halts (slots 71 to 92; Dec 4 credit outage, decided per sections 28 to 31)",
+      "new_tools_sha256": {
+        "analyze.py": "495bbd9454678e8db25c941278541440e67bb6429fa35bee89803d945beb3866",
+        "fc.py": "c41807103f09fce4207e5fa964d1b59aeaf1c66076038caead7146c617e2b55f",
+        "fc_run.py": "7413a99481c05c7c4fd35bfdffc4d755d1831210d8a9c3cde8d1202a2586c9c3",
+        "run_slot.py": "08327088f5bd05b6db056dd14920d193cd06288577ab1b80a95b6ca774b36a3a"
+      }
+    }
+  ],
+  "schedule": {
+    "seed": 268555185,
+    "sha256": "8670c2ffa5698e3f43fb1efeb5e65ed894aa222bbe2c874a472a74c0ef0a982b"
+  },
+  "slot_status": {
+    "1": "completed",
+    "2": "completed",
+    "3": "completed",
+    "4": "completed",
+    "5": "completed",
+    "6": "completed",
+    "7": "completed",
+    "8": "completed",
+    "9": "completed",
+    "10": "completed",
+    "11": "completed",
+    "12": "completed",
+    "13": "completed",
+    "14": "completed",
+    "15": "completed",
+    "16": "completed",
+    "17": "completed",
+    "18": "completed",
+    "19": "completed",
+    "20": "completed",
+    "21": "completed",
+    "22": "completed",
+    "23": "completed",
+    "24": "completed",
+    "25": "completed",
+    "26": "completed",
+    "27": "completed",
+    "28": "completed",
+    "29": "completed",
+    "30": "completed",
+    "31": "completed",
+    "32": "completed",
+    "33": "completed",
+    "34": "completed",
+    "35": "completed",
+    "36": "completed",
+    "37": "completed",
+    "38": "completed",
+    "39": "completed",
+    "40": "completed",
+    "41": "completed",
+    "42": "completed",
+    "43": "completed",
+    "44": "completed",
+    "45": "completed",
+    "46": "completed",
+    "47": "completed",
+    "48": "completed",
+    "49": "completed",
+    "50": "completed",
+    "51": "completed",
+    "52": "completed",
+    "53": "completed",
+    "54": "completed",
+    "55": "completed",
+    "56": "completed",
+    "57": "completed",
+    "58": "completed",
+    "59": "completed",
+    "60": "completed",
+    "61": "completed",
+    "62": "completed",
+    "63": "completed",
+    "64": "completed",
+    "65": "completed",
+    "66": "completed",
+    "67": "completed",
+    "68": "completed",
+    "69": "completed",
+    "70": "completed",
+    "71": "completed",
+    "72": "completed",
+    "73": "completed",
+    "74": "completed",
+    "75": "completed",
+    "76": "completed",
+    "77": "completed",
+    "78": "completed",
+    "79": "completed",
+    "80": "completed",
+    "81": "completed",
+    "82": "completed",
+    "83": "completed",
+    "84": "completed",
+    "85": "completed",
+    "86": "completed",
+    "87": "completed",
+    "88": "completed",
+    "89": "completed",
+    "90": "completed",
+    "91": "completed",
+    "92": "completed",
+    "93": "not dispatched (cancelled)",
+    "94": "not dispatched (cancelled)",
+    "95": "not dispatched (cancelled)",
+    "96": "not dispatched (cancelled)",
+    "97": "not dispatched (cancelled)",
+    "98": "not dispatched (cancelled)",
+    "99": "not dispatched (cancelled)",
+    "100": "not dispatched (cancelled)",
+    "101": "not dispatched (cancelled)",
+    "102": "not dispatched (cancelled)",
+    "103": "not dispatched (cancelled)",
+    "104": "not dispatched (cancelled)",
+    "105": "not dispatched (cancelled)",
+    "106": "not dispatched (cancelled)",
+    "107": "not dispatched (cancelled)",
+    "108": "not dispatched (cancelled)",
+    "109": "not dispatched (cancelled)",
+    "110": "not dispatched (cancelled)",
+    "111": "not dispatched (cancelled)",
+    "112": "not dispatched (cancelled)",
+    "113": "not dispatched (cancelled)",
+    "114": "not dispatched (cancelled)",
+    "115": "not dispatched (cancelled)",
+    "116": "not dispatched (cancelled)"
+  },
+  "status_counts": {
+    "completed": 92,
+    "exhausted": 0,
+    "interrupted": 0,
+    "halted-unresolved": 0,
+    "not dispatched (cancelled)": 24,
+    "not dispatched (stopped)": 0,
+    "stopped with retries remaining": 0,
+    "pending": 0
+  },
+  "primary": {
+    "contrast": "E3a - E0",
+    "scope": "full E3a package vs E0 on the 23 holdout tasks, pinned model, judge and task revision; not the hidden test set, other models or any single component",
+    "primary_freeze": true,
+    "complete": true,
+    "pairs_retained": 46,
+    "lost_pairs": [],
+    "estimate": {
+      "estimate": -0.03837141304347826,
+      "available": true
+    },
+    "test": {
+      "p": 0.32185678143218566,
+      "B": 100000,
+      "seed": 16348071,
+      "observed_abs": 0.038371413043478256
+    },
+    "interval_95": {
+      "available": true,
+      "method": "welch",
+      "estimate": -0.03837141304347826,
+      "se": 0.018904718073763694,
+      "df": 4.0263633878399565,
+      "low": -0.09072406396957758,
+      "high": 0.01398123788262106
+    },
+    "interval_90": {
+      "available": true,
+      "method": "welch",
+      "estimate": -0.03837141304347826,
+      "se": 0.018904718073763694,
+      "df": 4.0263633878399565,
+      "low": -0.07859767527980455,
+      "high": 0.001854849192848021
+    },
+    "pair_differences": {
+      "backfeed-energization-reply": [
+        0.0,
+        0.37705
+      ],
+      "cooling-water-flush-plan": [
+        0.01944399999999999,
+        -0.269444
+      ],
+      "data-center-site-model": [
+        -1.0,
+        -1.0
+      ],
+      "data-hall-device-takeoff": [
+        -0.06956599999999999,
+        -0.03478200000000001
+      ],
+      "data-hall-mep-routing": [
+        0.0,
+        0.0
+      ],
+      "data-hall-mep-routing-offset": [
+        0.0,
+        0.0
+      ],
+      "division-26-specifications": [
+        0.01070299999999999,
+        -0.04458000000000001
+      ],
+      "emergency-spillway-check": [
+        0.027026999999999968,
+        -0.08108100000000001
+      ],
+      "engineers-estimate-check": [
+        -0.21739100000000003,
+        0.21739100000000003
+      ],
+      "eor-review-corrections": [
+        0.03451000000000001,
+        0.021569000000000005
+      ],
+      "fill-compaction-acceptance": [
+        -0.046296000000000004,
+        -0.00925899999999999
+      ],
+      "fire-test-validation-memo": [
+        -0.024038999999999977,
+        0.504807
+      ],
+      "foundation-strategy": [
+        0.0,
+        -0.01874999999999999
+      ],
+      "frame-extension-method": [
+        0.0,
+        0.0
+      ],
+      "landscape-sheet-revision": [
+        -0.285714,
+        -0.27272699999999994
+      ],
+      "les-mesh-resolution": [
+        0.0,
+        0.0
+      ],
+      "mv-conveyance-study": [
+        0.219007,
+        0.06171999999999997
+      ],
+      "pre-application-capacity-response": [
+        0.10256400000000002,
+        0.0
+      ],
+      "roof-deck-design": [
+        0.030952000000000035,
+        0.011904999999999999
+      ],
+      "seismic-diaphragm-shear": [
+        0.048739000000000005,
+        -0.02016800000000002
+      ],
+      "shoring-design-verification": [
+        -0.02459,
+        0.03278700000000001
+      ],
+      "solar-supplemental-review": [
+        -0.025973999999999997,
+        -0.025973999999999997
+      ],
+      "solar-witness-test-package": [
+        0.0,
+        -0.014925000000000022
+      ]
+    },
+    "note": "The p-value tests the sharp null of no effect on any run, not whether the average effect exceeds 0.02.",
+    "verdict": "not confirmed",
+    "label": "confirmatory under a post-loss amendment (plan v1.21 section 20)",
+    "precision_q2": {
+      "95": "At 95%, gains above +0.014 and losses beyond -0.091 are ruled out (full E3a package vs E0, these 23 tasks, pinned model and judge).",
+      "90": "At 90%, gains above +0.002 and losses beyond -0.079 are ruled out (full E3a package vs E0, these 23 tasks, pinned model and judge)."
+    },
+    "leave_one_task_out": {
+      "backfeed-energization-reply": -0.04868488636363637,
+      "cooling-water-flush-plan": -0.03443375,
+      "data-center-site-model": 0.005338977272727273,
+      "data-hall-device-takeoff": -0.03774402272727272,
+      "data-hall-mep-routing": -0.04011556818181818,
+      "data-hall-mep-routing-offset": -0.04011556818181818,
+      "division-26-specifications": -0.03934563636363637,
+      "emergency-spillway-check": -0.03888706818181818,
+      "engineers-estimate-check": -0.04011556818181818,
+      "eor-review-corrections": -0.04139009090909091,
+      "fill-compaction-acceptance": -0.038852954545454545,
+      "fire-test-validation-memo": -0.051042113636363635,
+      "foundation-strategy": -0.03968943181818182,
+      "frame-extension-method": -0.04011556818181818,
+      "landscape-sheet-revision": -0.027423727272727273,
+      "les-mesh-resolution": -0.04011556818181818,
+      "mv-conveyance-study": -0.046495727272727265,
+      "pre-application-capacity-response": -0.04244656818181818,
+      "roof-deck-design": -0.04108959090909091,
+      "seismic-diaphragm-shear": -0.04076490909090909,
+      "shoring-design-verification": -0.040301863636363636,
+      "solar-supplemental-review": -0.03893493181818181,
+      "solar-witness-test-package": -0.03977636363636364
+    },
+    "sensitivity_label": "full panel",
+    "by_shared_environment": {
+      "yes": {
+        "tasks": 8,
+        "estimate": 0.052884437500000006
+      },
+      "no": {
+        "tasks": 15,
+        "estimate": -0.0870412
+      }
+    },
+    "discipline_weighted": -0.0024028023278061246,
+    "sensitivity_pair1": {
+      "available": true,
+      "estimate": -0.052201043478260864,
+      "test": {
+        "estimate": -0.052201043478260864,
+        "p": 0.34893651063489367,
+        "B": 100000,
+        "seed": 16348071
+      },
+      "interval_95": {
+        "available": true,
+        "low": -0.15060753685582023,
+        "high": 0.04620544989929849,
+        "se": 0.047450586489854264,
+        "df": 22
+      },
+      "interval_90": {
+        "available": true,
+        "low": -0.13368055113035726,
+        "high": 0.02927846417383552,
+        "se": 0.047450586489854264,
+        "df": 22
+      },
+      "label": "pair 1 only; across-task t interval (22 df) mixes differences between tasks with run noise; never a verdict"
+    }
+  },
+  "cost_holdout": {
+    "base": {
+      "task_means_new": {
+        "backfeed-energization-reply": 0.4250255,
+        "cooling-water-flush-plan": 5.785465575,
+        "data-center-site-model": 0.7605919999999999,
+        "data-hall-device-takeoff": 7.8374523375,
+        "data-hall-mep-routing": 8.589948175,
+        "data-hall-mep-routing-offset": 10.028246,
+        "division-26-specifications": 5.653516025,
+        "emergency-spillway-check": 0.5680972125,
+        "engineers-estimate-check": 1.335235075,
+        "eor-review-corrections": 2.9954003625,
+        "fill-compaction-acceptance": 0.6676276125,
+        "fire-test-validation-memo": 0.524934,
+        "foundation-strategy": 1.7147585875,
+        "frame-extension-method": 1.095538725,
+        "landscape-sheet-revision": 0.6547870625000001,
+        "les-mesh-resolution": 0.2740646,
+        "mv-conveyance-study": 2.9381825,
+        "pre-application-capacity-response": 1.137182525,
+        "roof-deck-design": 1.5391545875,
+        "seismic-diaphragm-shear": 2.095089725,
+        "shoring-design-verification": 0.9704775999999999,
+        "solar-supplemental-review": 0.6121049999999999,
+        "solar-witness-test-package": 1.1113792125
+      },
+      "task_means_old": {
+        "backfeed-energization-reply": 0.445768575,
+        "cooling-water-flush-plan": 3.8977686375,
+        "data-center-site-model": 0.9404482875,
+        "data-hall-device-takeoff": 9.0187422375,
+        "data-hall-mep-routing": 12.010378424999999,
+        "data-hall-mep-routing-offset": 13.006847324999999,
+        "division-26-specifications": 2.780212725,
+        "emergency-spillway-check": 0.5472932625,
+        "engineers-estimate-check": 0.8249743125,
+        "eor-review-corrections": 3.0129402374999996,
+        "fill-compaction-acceptance": 0.7583377875,
+        "fire-test-validation-memo": 0.46191146250000004,
+        "foundation-strategy": 2.299893975,
+        "frame-extension-method": 0.9140073,
+        "landscape-sheet-revision": 0.5369527125,
+        "les-mesh-resolution": 0.3559093875,
+        "mv-conveyance-study": 2.5235879624999997,
+        "pre-application-capacity-response": 0.8692823625,
+        "roof-deck-design": 1.3160315625,
+        "seismic-diaphragm-shear": 2.3041751999999995,
+        "shoring-design-verification": 0.7908813749999999,
+        "solar-supplemental-review": 0.8901965624999999,
+        "solar-witness-test-package": 1.1091053624999998
+      },
+      "equal_task_mean_new": 2.5788808695652174,
+      "equal_task_mean_old": 2.678941175543478,
+      "ceiling_ok": false,
+      "ratio_ok": true
+    },
+    "strict": {
+      "task_means_new": {
+        "backfeed-energization-reply": 0.4250255,
+        "cooling-water-flush-plan": 5.785465575,
+        "data-center-site-model": 0.7605919999999999,
+        "data-hall-device-takeoff": 7.8374523375,
+        "data-hall-mep-routing": 8.589948175,
+        "data-hall-mep-routing-offset": 10.028246,
+        "division-26-specifications": 5.653516025,
+        "emergency-spillway-check": 0.5680972125,
+        "engineers-estimate-check": 1.335235075,
+        "eor-review-corrections": 2.9954003625,
+        "fill-compaction-acceptance": 0.6676276125,
+        "fire-test-validation-memo": 0.524934,
+        "foundation-strategy": 1.7147585875,
+        "frame-extension-method": 1.095538725,
+        "landscape-sheet-revision": 0.6547870625000001,
+        "les-mesh-resolution": 0.2740646,
+        "mv-conveyance-study": 2.9381825,
+        "pre-application-capacity-response": 1.137182525,
+        "roof-deck-design": 1.5391545875,
+        "seismic-diaphragm-shear": 2.095089725,
+        "shoring-design-verification": 0.9704775999999999,
+        "solar-supplemental-review": 0.6121049999999999,
+        "solar-witness-test-package": 1.1113792125
+      },
+      "task_means_old": {
+        "backfeed-energization-reply": 0.445768575,
+        "cooling-water-flush-plan": 3.8977686375,
+        "data-center-site-model": 0.9404482875,
+        "data-hall-device-takeoff": 9.0187422375,
+        "data-hall-mep-routing": 12.010378424999999,
+        "data-hall-mep-routing-offset": 13.006847324999999,
+        "division-26-specifications": 2.780212725,
+        "emergency-spillway-check": 0.5472932625,
+        "engineers-estimate-check": 0.8249743125,
+        "eor-review-corrections": 3.0129402374999996,
+        "fill-compaction-acceptance": 0.7583377875,
+        "fire-test-validation-memo": 0.46191146250000004,
+        "foundation-strategy": 2.299893975,
+        "frame-extension-method": 0.9140073,
+        "landscape-sheet-revision": 0.5369527125,
+        "les-mesh-resolution": 0.3559093875,
+        "mv-conveyance-study": 2.5235879624999997,
+        "pre-application-capacity-response": 0.8692823625,
+        "roof-deck-design": 1.3160315625,
+        "seismic-diaphragm-shear": 2.3041751999999995,
+        "shoring-design-verification": 0.7908813749999999,
+        "solar-supplemental-review": 0.8901965624999999,
+        "solar-witness-test-package": 1.1091053624999998
+      },
+      "equal_task_mean_new": 2.5788808695652174,
+      "equal_task_mean_old": 2.678941175543478,
+      "ceiling_ok": false,
+      "ratio_ok": true
+    },
+    "status": "not met",
+    "cost_difference": -0.10006030597826054,
+    "totals": {
+      "new_metered": 118.62852,
+      "new_imputed": 0.0,
+      "old_metered": 123.231294075,
+      "old_imputed": 0.0
+    },
+    "matched_pairs": 46,
+    "missing_cost_slots": [],
+    "slots_outside_retained_panel": []
+  },
+  "delivery_holdout": {
+    "package_counts_full_panel": {
+      "E0": {
+        "complete": 44,
+        "not assessed": 2
+      },
+      "E3a": {
+        "complete": 42,
+        "not assessed": 2,
+        "defective": 1,
+        "unknown": 1
+      }
+    },
+    "paired_observable": 43,
+    "pairs_dropped_unknown_or_not_assessed": 3,
+    "complete_rate_E0": 1.0,
+    "complete_rate_E3a": 0.9767441860465116,
+    "label": "paired comparison conditional on both packages being observable"
+  },
+  "zero_and_runtime_holdout": {
+    "zero_score_risk_difference": 0.06521739130434782,
+    "tasks": 23,
+    "paired_runtime_difference_s": 67.34782608695652,
+    "pairs": 46
+  },
+  "pilot_tasks": {
+    "tasks": {
+      "fire-solve-convergence": {
+        "E0": null,
+        "E3a": null,
+        "E0_earlier_runs": [
+          0.333333,
+          0.341085,
+          0.286822,
+          0.418605
+        ]
+      },
+      "footing-settlement-verification": {
+        "E0": null,
+        "E3a": null,
+        "E0_earlier_runs": [
+          0.306452,
+          0.306452,
+          0.306452,
+          0.306452
+        ]
+      },
+      "heat-rejection-life-cycle-cost": {
+        "E0": null,
+        "E3a": null,
+        "E0_earlier_runs": [
+          0.675825,
+          0.385714,
+          0.995123,
+          0.675945
+        ]
+      },
+      "lv-cable-sizing": {
+        "E0": null,
+        "E3a": null,
+        "E0_earlier_runs": [
+          0.296998,
+          0.273247,
+          0.261818,
+          0.50688
+        ]
+      },
+      "permission-to-operate-memo": {
+        "E0": null,
+        "E3a": null,
+        "E0_earlier_runs": [
+          0.068182,
+          0.068182,
+          0.068182,
+          0.068182
+        ]
+      },
+      "wind-diaphragm-shear": {
+        "E0": null,
+        "E3a": null,
+        "E0_earlier_runs": [
+          0.128571,
+          0.107937,
+          0.14127,
+          0.14127
+        ]
+      }
+    },
+    "label": "descriptive; these tasks shaped development; no drift flag"
+  },
+  "cost_pilot": {
+    "status": "incomplete",
+    "reason": "no retained runs",
+    "matched_pairs": 0,
+    "missing_cost_slots": [],
+    "slots_outside_retained_panel": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ]
+  },
+  "delivery_pilot": {
+    "package_counts_full_panel": {
+      "E0": {},
+      "E3a": {}
+    },
+    "paired_observable": 0,
+    "pairs_dropped_unknown_or_not_assessed": 0,
+    "complete_rate_E0": null,
+    "complete_rate_E3a": null,
+    "label": "paired comparison conditional on both packages being observable"
+  },
+  "spend": {
+    "ledger": 365.850653475,
+    "billing": 400.22,
+    "spend": 400.22,
+    "fc_spend": 285.26000000000005,
+    "attempts_counted": 122
+  },
+  "runs": {
+    "landscape-sheet-revision|1|E0": {
+      "seq": 1,
+      "task": "landscape-sheet-revision",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 1.0,
+      "seconds": 571,
+      "metered": 0.428208225,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/landscape-sheet-revision__mVmARcE",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "landscape-sheet-revision|1|E3a": {
+      "seq": 2,
+      "task": "landscape-sheet-revision",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.714286,
+      "seconds": 631,
+      "metered": 0.529303,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/landscape-sheet-revision__L4Zj6xF",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "landscape-sheet-revision|2|E3a": {
+      "seq": 3,
+      "task": "landscape-sheet-revision",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.584416,
+      "seconds": 867,
+      "metered": 0.7802711250000001,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/landscape-sheet-revision__pPhhb6a",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "landscape-sheet-revision|2|E0": {
+      "seq": 4,
+      "task": "landscape-sheet-revision",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.857143,
+      "seconds": 769,
+      "metered": 0.6456972,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/landscape-sheet-revision__e7XKwKW",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "mv-conveyance-study|1|E3a": {
+      "seq": 5,
+      "task": "mv-conveyance-study",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.292497,
+      "seconds": 2043,
+      "metered": 2.840197,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/mv-conveyance-study__BHzXFHR",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "mv-conveyance-study|1|E0": {
+      "seq": 6,
+      "task": "mv-conveyance-study",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.07349,
+      "seconds": 2696,
+      "metered": 2.55762345,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/mv-conveyance-study__dgFX3Wa",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "mv-conveyance-study|2|E0": {
+      "seq": 7,
+      "task": "mv-conveyance-study",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.221645,
+      "seconds": 2763,
+      "metered": 2.489552475,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/mv-conveyance-study__9q8inLF",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "mv-conveyance-study|2|E3a": {
+      "seq": 8,
+      "task": "mv-conveyance-study",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.283365,
+      "seconds": 2636,
+      "metered": 3.036168,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/mv-conveyance-study__fYCgba5",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fire-test-validation-memo|1|E3a": {
+      "seq": 9,
+      "task": "fire-test-validation-memo",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.451923,
+      "seconds": 790,
+      "metered": 0.465971,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fire-test-validation-memo__BPpzvhn",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fire-test-validation-memo|1|E0": {
+      "seq": 10,
+      "task": "fire-test-validation-memo",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.475962,
+      "seconds": 851,
+      "metered": 0.482388225,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fire-test-validation-memo__SsJ2wVU",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fire-test-validation-memo|2|E0": {
+      "seq": 11,
+      "task": "fire-test-validation-memo",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.331731,
+      "seconds": 741,
+      "metered": 0.4414347,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fire-test-validation-memo__JXqT8K4",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fire-test-validation-memo|2|E3a": {
+      "seq": 12,
+      "task": "fire-test-validation-memo",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.836538,
+      "seconds": 790,
+      "metered": 0.583897,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fire-test-validation-memo__78tW3p6",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "shoring-design-verification|1|E0": {
+      "seq": 13,
+      "task": "shoring-design-verification",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.303279,
+      "seconds": 1093,
+      "metered": 0.8984777999999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/shoring-design-verification__H5B3kMp",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "shoring-design-verification|1|E3a": {
+      "seq": 14,
+      "task": "shoring-design-verification",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.278689,
+      "seconds": 1047,
+      "metered": 1.0510842,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/shoring-design-verification__i35s6ja",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "shoring-design-verification|2|E0": {
+      "seq": 15,
+      "task": "shoring-design-verification",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.237705,
+      "seconds": 803,
+      "metered": 0.6832849499999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/shoring-design-verification__r7ga7Sc",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "shoring-design-verification|2|E3a": {
+      "seq": 16,
+      "task": "shoring-design-verification",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.270492,
+      "seconds": 1293,
+      "metered": 0.889871,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/shoring-design-verification__8QMRAf2",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "seismic-diaphragm-shear|1|E3a": {
+      "seq": 17,
+      "task": "seismic-diaphragm-shear",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.295798,
+      "seconds": 2012,
+      "metered": 1.63796445,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/seismic-diaphragm-shear__pu3FQPF",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "seismic-diaphragm-shear|1|E0": {
+      "seq": 18,
+      "task": "seismic-diaphragm-shear",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.247059,
+      "seconds": 2322,
+      "metered": 2.4615183,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/seismic-diaphragm-shear__RbosCrH",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "seismic-diaphragm-shear|2|E3a": {
+      "seq": 19,
+      "task": "seismic-diaphragm-shear",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.270588,
+      "seconds": 2322,
+      "metered": 2.552215,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/seismic-diaphragm-shear__VJZCZbm",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "seismic-diaphragm-shear|2|E0": {
+      "seq": 20,
+      "task": "seismic-diaphragm-shear",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.290756,
+      "seconds": 1845,
+      "metered": 2.1468320999999997,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/seismic-diaphragm-shear__DMTfrMM",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fill-compaction-acceptance|1|E0": {
+      "seq": 21,
+      "task": "fill-compaction-acceptance",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.212963,
+      "seconds": 880,
+      "metered": 0.604292625,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fill-compaction-acceptance__jmdkUE4",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fill-compaction-acceptance|1|E3a": {
+      "seq": 22,
+      "task": "fill-compaction-acceptance",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.166667,
+      "seconds": 984,
+      "metered": 0.724335,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fill-compaction-acceptance__fJA7v8C",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fill-compaction-acceptance|2|E3a": {
+      "seq": 23,
+      "task": "fill-compaction-acceptance",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.138889,
+      "seconds": 876,
+      "metered": 0.610920225,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fill-compaction-acceptance__8Rkv9Dn",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "fill-compaction-acceptance|2|E0": {
+      "seq": 24,
+      "task": "fill-compaction-acceptance",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.148148,
+      "seconds": 1169,
+      "metered": 0.91238295,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/fill-compaction-acceptance__Hrqd9w2",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "emergency-spillway-check|1|E0": {
+      "seq": 25,
+      "task": "emergency-spillway-check",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.351351,
+      "seconds": 793,
+      "metered": 0.524632875,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/emergency-spillway-check__mTpap5s",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "emergency-spillway-check|1|E3a": {
+      "seq": 26,
+      "task": "emergency-spillway-check",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.378378,
+      "seconds": 789,
+      "metered": 0.578194275,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/emergency-spillway-check__pXrJYWd",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "emergency-spillway-check|2|E3a": {
+      "seq": 27,
+      "task": "emergency-spillway-check",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.297297,
+      "seconds": 845,
+      "metered": 0.55800015,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/emergency-spillway-check__9ftP6xq",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "emergency-spillway-check|2|E0": {
+      "seq": 28,
+      "task": "emergency-spillway-check",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.378378,
+      "seconds": 778,
+      "metered": 0.56995365,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/emergency-spillway-check__9Z72h5u",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-witness-test-package|1|E3a": {
+      "seq": 29,
+      "task": "solar-witness-test-package",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.38806,
+      "seconds": 1280,
+      "metered": 1.173742425,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "not assessed",
+      "delivery_items": [],
+      "trial": "attempt1/jobs/dev/solar-witness-test-package__WH8ayUt",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-witness-test-package|1|E0": {
+      "seq": 30,
+      "task": "solar-witness-test-package",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.38806,
+      "seconds": 1031,
+      "metered": 1.1303058,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "not assessed",
+      "delivery_items": [],
+      "trial": "attempt1/jobs/dev/solar-witness-test-package__iCxE63d",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-witness-test-package|2|E3a": {
+      "seq": 31,
+      "task": "solar-witness-test-package",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.358209,
+      "seconds": 906,
+      "metered": 1.049016,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 4,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "not assessed",
+      "delivery_items": [],
+      "trial": "attempt1/jobs/dev/solar-witness-test-package__QNkxff2",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-witness-test-package|2|E0": {
+      "seq": 32,
+      "task": "solar-witness-test-package",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.373134,
+      "seconds": 872,
+      "metered": 1.087904925,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 4,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "not assessed",
+      "delivery_items": [],
+      "trial": "attempt1/jobs/dev/solar-witness-test-package__NubLzzd",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-center-site-model|1|E0": {
+      "seq": 33,
+      "task": "data-center-site-model",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 1.0,
+      "seconds": 1423,
+      "metered": 1.23197355,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-center-site-model__fsKvA5A",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-center-site-model|1|E3a": {
+      "seq": 34,
+      "task": "data-center-site-model",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 1203,
+      "metered": 0.719313,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-center-site-model__PX95AQY",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-center-site-model|2|E0": {
+      "seq": 35,
+      "task": "data-center-site-model",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 1.0,
+      "seconds": 1043,
+      "metered": 0.6489230250000001,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-center-site-model__3zFPcFy",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-center-site-model|2|E3a": {
+      "seq": 36,
+      "task": "data-center-site-model",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 1163,
+      "metered": 0.801871,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-center-site-model__E3grUVK",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "backfeed-energization-reply|1|E3a": {
+      "seq": 37,
+      "task": "backfeed-energization-reply",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.163934,
+      "seconds": 655,
+      "metered": 0.43304,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/backfeed-energization-reply__XE29MiV",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "backfeed-energization-reply|1|E0": {
+      "seq": 38,
+      "task": "backfeed-energization-reply",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.163934,
+      "seconds": 663,
+      "metered": 0.45584205,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/backfeed-energization-reply__xrWtgGe",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "backfeed-energization-reply|2|E3a": {
+      "seq": 39,
+      "task": "backfeed-energization-reply",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.540984,
+      "seconds": 766,
+      "metered": 0.417011,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/backfeed-energization-reply__PwNv4Fq",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "backfeed-energization-reply|2|E0": {
+      "seq": 40,
+      "task": "backfeed-energization-reply",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.163934,
+      "seconds": 558,
+      "metered": 0.4356951,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/backfeed-energization-reply__eWrKkPA",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-supplemental-review|1|E3a": {
+      "seq": 41,
+      "task": "solar-supplemental-review",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.220779,
+      "seconds": 812,
+      "metered": 0.628033,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/solar-supplemental-review__7bpNmtU",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-supplemental-review|1|E0": {
+      "seq": 42,
+      "task": "solar-supplemental-review",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.246753,
+      "seconds": 1038,
+      "metered": 1.272461025,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/solar-supplemental-review__AYuXGos",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-supplemental-review|2|E0": {
+      "seq": 43,
+      "task": "solar-supplemental-review",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.246753,
+      "seconds": 723,
+      "metered": 0.5079321,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/solar-supplemental-review__YafcsZC",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "solar-supplemental-review|2|E3a": {
+      "seq": 44,
+      "task": "solar-supplemental-review",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.220779,
+      "seconds": 857,
+      "metered": 0.596177,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/solar-supplemental-review__UDaHtgx",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "eor-review-corrections|1|E3a": {
+      "seq": 45,
+      "task": "eor-review-corrections",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.232549,
+      "seconds": 2339,
+      "metered": 3.24209925,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/eor-review-corrections__xYXv5BD",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "eor-review-corrections|1|E0": {
+      "seq": 46,
+      "task": "eor-review-corrections",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.198039,
+      "seconds": 2066,
+      "metered": 2.715233925,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/eor-review-corrections__KGkDdqD",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "eor-review-corrections|2|E0": {
+      "seq": 47,
+      "task": "eor-review-corrections",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.233333,
+      "seconds": 2718,
+      "metered": 3.3106465499999995,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/eor-review-corrections__BDbPnM8",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "eor-review-corrections|2|E3a": {
+      "seq": 48,
+      "task": "eor-review-corrections",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.254902,
+      "seconds": 2303,
+      "metered": 2.748701475,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/eor-review-corrections__8bjdw6F",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "cooling-water-flush-plan|1|E0": {
+      "seq": 49,
+      "task": "cooling-water-flush-plan",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.230556,
+      "seconds": 2577,
+      "metered": 4.708316925,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/cooling-water-flush-plan__d5BY7Qm",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "cooling-water-flush-plan|1|E3a": {
+      "seq": 50,
+      "task": "cooling-water-flush-plan",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.25,
+      "seconds": 3954,
+      "metered": 4.103628,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/cooling-water-flush-plan__tiPD722",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "cooling-water-flush-plan|2|E0": {
+      "seq": 51,
+      "task": "cooling-water-flush-plan",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.269444,
+      "seconds": 2688,
+      "metered": 3.08722035,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/cooling-water-flush-plan__BMoQ5YZ",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "cooling-water-flush-plan|2|E3a": {
+      "seq": 52,
+      "task": "cooling-water-flush-plan",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 3739,
+      "metered": 7.467303149999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "defective",
+      "delivery_items": [
+        "placeholder"
+      ],
+      "trial": "attempt1/jobs/dev/cooling-water-flush-plan__wZTrEGQ",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "les-mesh-resolution|1|E0": {
+      "seq": 53,
+      "task": "les-mesh-resolution",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.109756,
+      "seconds": 483,
+      "metered": 0.2788113,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/les-mesh-resolution__wJGUbjW",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "les-mesh-resolution|1|E3a": {
+      "seq": 54,
+      "task": "les-mesh-resolution",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.109756,
+      "seconds": 526,
+      "metered": 0.312493,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/les-mesh-resolution__NiZeLCe",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "les-mesh-resolution|2|E3a": {
+      "seq": 55,
+      "task": "les-mesh-resolution",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.109756,
+      "seconds": 518,
+      "metered": 0.2356362,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/les-mesh-resolution__FBRftXm",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "les-mesh-resolution|2|E0": {
+      "seq": 56,
+      "task": "les-mesh-resolution",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.109756,
+      "seconds": 617,
+      "metered": 0.433007475,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/les-mesh-resolution__8ah2A6F",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "engineers-estimate-check|1|E0": {
+      "seq": 57,
+      "task": "engineers-estimate-check",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.347826,
+      "seconds": 1531,
+      "metered": 0.849590625,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/engineers-estimate-check__tZmxXgi",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "engineers-estimate-check|1|E3a": {
+      "seq": 58,
+      "task": "engineers-estimate-check",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.130435,
+      "seconds": 1275,
+      "metered": 0.8481451499999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/engineers-estimate-check__UZZdHUK",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "engineers-estimate-check|2|E3a": {
+      "seq": 59,
+      "task": "engineers-estimate-check",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.347826,
+      "seconds": 1698,
+      "metered": 1.822325,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/engineers-estimate-check__ZScpAwd",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "engineers-estimate-check|2|E0": {
+      "seq": 60,
+      "task": "engineers-estimate-check",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.130435,
+      "seconds": 1194,
+      "metered": 0.800358,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/engineers-estimate-check__UuH8fDe",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "pre-application-capacity-response|1|E0": {
+      "seq": 61,
+      "task": "pre-application-capacity-response",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.205128,
+      "seconds": 1015,
+      "metered": 0.965361225,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/pre-application-capacity-respons__4azm79g",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "pre-application-capacity-response|1|E3a": {
+      "seq": 62,
+      "task": "pre-application-capacity-response",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.307692,
+      "seconds": 1064,
+      "metered": 1.005085,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/pre-application-capacity-respons__6dSkY3d",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "pre-application-capacity-response|2|E3a": {
+      "seq": 63,
+      "task": "pre-application-capacity-response",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.307692,
+      "seconds": 1074,
+      "metered": 1.2692800499999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/pre-application-capacity-respons__GCtzdW3",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "pre-application-capacity-response|2|E0": {
+      "seq": 64,
+      "task": "pre-application-capacity-response",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.307692,
+      "seconds": 822,
+      "metered": 0.7732035,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/pre-application-capacity-respons__Mw3jNw6",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing-offset|1|E0": {
+      "seq": 65,
+      "task": "data-hall-mep-routing-offset",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 4732,
+      "metered": 11.889555,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing-offset__3FPE3rd",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing-offset|1|E3a": {
+      "seq": 66,
+      "task": "data-hall-mep-routing-offset",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 5457,
+      "metered": 10.04837,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "unknown",
+      "delivery_items": [
+        "unknown"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing-offset__uCE2esR",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing-offset|2|E0": {
+      "seq": 67,
+      "task": "data-hall-mep-routing-offset",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 5807,
+      "metered": 14.12413965,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing-offset__CMNfwDm",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing-offset|2|E3a": {
+      "seq": 68,
+      "task": "data-hall-mep-routing-offset",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 3976,
+      "metered": 10.008122,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing-offset__XS9RTGA",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing|1|E3a": {
+      "seq": 69,
+      "task": "data-hall-mep-routing",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 6979,
+      "metered": 7.174267349999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__y83Kjuq",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing|1|E0": {
+      "seq": 70,
+      "task": "data-hall-mep-routing",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 5739,
+      "metered": 14.746575225,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 1,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__6EPdQBj",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing|2|E3a": {
+      "seq": 71,
+      "task": "data-hall-mep-routing",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 5509,
+      "metered": 10.005629,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__VKm8gqT",
+      "graded_by": "",
+      "provisional_outcomes_differing": []
+    },
+    "data-hall-mep-routing|2|E0": {
+      "seq": 72,
+      "task": "data-hall-mep-routing",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.0,
+      "seconds": 4619,
+      "metered": 9.274181624999999,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-mep-routing__k5wzwax",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:11:06.600220+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "roof-deck-design|1|E0": {
+      "seq": 73,
+      "task": "roof-deck-design",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.278572,
+      "seconds": 1378,
+      "metered": 1.250733825,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/roof-deck-design__Sf6VBvM",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:12:04.075663+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "roof-deck-design|1|E3a": {
+      "seq": 74,
+      "task": "roof-deck-design",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.309524,
+      "seconds": 1442,
+      "metered": 1.7116971749999998,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/roof-deck-design__hd9gKgN",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:13:45.877815+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "roof-deck-design|2|E3a": {
+      "seq": 75,
+      "task": "roof-deck-design",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.297619,
+      "seconds": 1377,
+      "metered": 1.366612,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/roof-deck-design__KaEP9Vk",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:14:33.212148+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "roof-deck-design|2|E0": {
+      "seq": 76,
+      "task": "roof-deck-design",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.285714,
+      "seconds": 1373,
+      "metered": 1.3813293,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/roof-deck-design__9NzApkd",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:15:56.558125+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "data-hall-device-takeoff|1|E3a": {
+      "seq": 77,
+      "task": "data-hall-device-takeoff",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.13913,
+      "seconds": 4194,
+      "metered": 8.4105282,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-device-takeoff__GCcPiBP",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:17:32.490022+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "data-hall-device-takeoff|1|E0": {
+      "seq": 78,
+      "task": "data-hall-device-takeoff",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.208696,
+      "seconds": 5126,
+      "metered": 10.23596445,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-device-takeoff__r4wQBsN",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:18:57.245784+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "data-hall-device-takeoff|2|E3a": {
+      "seq": 79,
+      "task": "data-hall-device-takeoff",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.208696,
+      "seconds": 3553,
+      "metered": 7.264376475,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-device-takeoff__3dZwYcZ",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:20:32.334035+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "data-hall-device-takeoff|2|E0": {
+      "seq": 80,
+      "task": "data-hall-device-takeoff",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.243478,
+      "seconds": 5267,
+      "metered": 7.801520025,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/data-hall-device-takeoff__fXvydXk",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:21:55.448998+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "frame-extension-method|1|E0": {
+      "seq": 81,
+      "task": "frame-extension-method",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.36,
+      "seconds": 1119,
+      "metered": 0.7939695,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/frame-extension-method__jDdzR9T",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:22:55.335182+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "frame-extension-method|1|E3a": {
+      "seq": 82,
+      "task": "frame-extension-method",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.36,
+      "seconds": 912,
+      "metered": 0.8423664,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/frame-extension-method__cteFxku",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:24:26.463953+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "frame-extension-method|2|E0": {
+      "seq": 83,
+      "task": "frame-extension-method",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.36,
+      "seconds": 960,
+      "metered": 1.0340451,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/frame-extension-method__YW6s6bs",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:25:53.095349+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "frame-extension-method|2|E3a": {
+      "seq": 84,
+      "task": "frame-extension-method",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.36,
+      "seconds": 1229,
+      "metered": 1.34871105,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/frame-extension-method__FomJAij",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:27:29.189854+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "division-26-specifications|1|E3a": {
+      "seq": 85,
+      "task": "division-26-specifications",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.212742,
+      "seconds": 2256,
+      "metered": 3.917959,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/division-26-specifications__mhPPvDJ",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:28:19.662056+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "division-26-specifications|1|E0": {
+      "seq": 86,
+      "task": "division-26-specifications",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.202039,
+      "seconds": 1631,
+      "metered": 2.652461625,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/division-26-specifications__NvT8ood",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:29:42.083606+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "division-26-specifications|2|E3a": {
+      "seq": 87,
+      "task": "division-26-specifications",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.181504,
+      "seconds": 3214,
+      "metered": 7.38907305,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/division-26-specifications__yXA8mjM",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:31:13.645484+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "division-26-specifications|2|E0": {
+      "seq": 88,
+      "task": "division-26-specifications",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.226084,
+      "seconds": 1553,
+      "metered": 2.9079638250000004,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/division-26-specifications__e8kR8YZ",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:32:41.241390+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "foundation-strategy|1|E3a": {
+      "seq": 89,
+      "task": "foundation-strategy",
+      "arm": "E3a",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.346875,
+      "seconds": 1218,
+      "metered": 1.664777,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/foundation-strategy__45TANLg",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:34:24.040030+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "foundation-strategy|1|E0": {
+      "seq": 90,
+      "task": "foundation-strategy",
+      "arm": "E0",
+      "pair": 1,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.346875,
+      "seconds": 1392,
+      "metered": 2.2178017499999996,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/foundation-strategy__LddZ2RW",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:35:55.845979+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "foundation-strategy|2|E3a": {
+      "seq": 91,
+      "task": "foundation-strategy",
+      "arm": "E3a",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.296875,
+      "seconds": 1258,
+      "metered": 1.764740175,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/foundation-strategy__8oZ3Vs3",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:37:31.239955+00:00",
+          "kind": "ok",
+          "status": "ok",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "ok",
+            "status": "ok",
+            "score": 0.0
+          }
+        }
+      ]
+    },
+    "foundation-strategy|2|E0": {
+      "seq": 92,
+      "task": "foundation-strategy",
+      "arm": "E0",
+      "pair": 2,
+      "phase": 1,
+      "class": "scored",
+      "kind": "ok",
+      "status": "ok",
+      "score": 0.315625,
+      "seconds": 1701,
+      "metered": 2.3819862,
+      "imputed": 0.0,
+      "results_source": "final file",
+      "attempt": 2,
+      "model": "gemini/gemini-3.8-flash",
+      "judge_model": "gemini-3.8-flash",
+      "delivery": "complete",
+      "delivery_items": [
+        "present and parseable"
+      ],
+      "trial": "attempt1/jobs/dev/foundation-strategy__NjwvnYc",
+      "graded_by": "",
+      "provisional_outcomes_differing": [
+        {
+          "attempt": 1,
+          "published_utc": "2026-12-04T04:38:58.179567+00:00",
+          "kind": "not started",
+          "status": "not started: your harness exited before its model produced any output",
+          "score": 0.0,
+          "record_unreadable": false,
+          "differs_from": [
+            "result used"
+          ],
+          "is_result_used": false,
+          "own_final_file": {
+            "kind": "not started",
+            "status": "not started: your harness exited before its model produced any output",
+            "score": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "quota_reopened_slots": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+  ],
+  "reopened_slots": [
+    31,
+    32
+  ],
+  "primary_as_frozen": {
+    "contrast": "E3a - E0",
+    "scope": "full E3a package vs E0 on the 23 holdout tasks, pinned model, judge and task revision; not the hidden test set, other models or any single component",
+    "primary_freeze": true,
+    "complete": false,
+    "pairs_retained": 45,
+    "lost_pairs": [
+      {
+        "task": "solar-witness-test-package",
+        "pair": 2,
+        "slots": {
+          "31": "exhausted",
+          "32": "exhausted"
+        }
+      }
+    ],
+    "estimate": {
+      "estimate": -0.03804695652173913,
+      "available": true
+    },
+    "test": {
+      "p": 0.32598674013259865,
+      "B": 100000,
+      "seed": 16348071,
+      "observed_abs": 0.038046956521739124
+    },
+    "interval_95": {
+      "available": true,
+      "method": "pooled",
+      "estimate": -0.03804695652173913,
+      "se": 0.019742425753524872,
+      "df": 22,
+      "low": -0.07899024158706919,
+      "high": 0.0028963285435909328
+    },
+    "interval_90": {
+      "available": true,
+      "method": "pooled",
+      "estimate": -0.03804695652173913,
+      "se": 0.019742425753524872,
+      "df": 22,
+      "low": -0.07194755184102399,
+      "high": -0.004146361202454277
+    },
+    "pair_differences": {
+      "backfeed-energization-reply": [
+        0.0,
+        0.37705
+      ],
+      "cooling-water-flush-plan": [
+        0.01944399999999999,
+        -0.269444
+      ],
+      "data-center-site-model": [
+        -1.0,
+        -1.0
+      ],
+      "data-hall-device-takeoff": [
+        -0.06956599999999999,
+        -0.03478200000000001
+      ],
+      "data-hall-mep-routing": [
+        0.0,
+        0.0
+      ],
+      "data-hall-mep-routing-offset": [
+        0.0,
+        0.0
+      ],
+      "division-26-specifications": [
+        0.01070299999999999,
+        -0.04458000000000001
+      ],
+      "emergency-spillway-check": [
+        0.027026999999999968,
+        -0.08108100000000001
+      ],
+      "engineers-estimate-check": [
+        -0.21739100000000003,
+        0.21739100000000003
+      ],
+      "eor-review-corrections": [
+        0.03451000000000001,
+        0.021569000000000005
+      ],
+      "fill-compaction-acceptance": [
+        -0.046296000000000004,
+        -0.00925899999999999
+      ],
+      "fire-test-validation-memo": [
+        -0.024038999999999977,
+        0.504807
+      ],
+      "foundation-strategy": [
+        0.0,
+        -0.01874999999999999
+      ],
+      "frame-extension-method": [
+        0.0,
+        0.0
+      ],
+      "landscape-sheet-revision": [
+        -0.285714,
+        -0.27272699999999994
+      ],
+      "les-mesh-resolution": [
+        0.0,
+        0.0
+      ],
+      "mv-conveyance-study": [
+        0.219007,
+        0.06171999999999997
+      ],
+      "pre-application-capacity-response": [
+        0.10256400000000002,
+        0.0
+      ],
+      "roof-deck-design": [
+        0.030952000000000035,
+        0.011904999999999999
+      ],
+      "seismic-diaphragm-shear": [
+        0.048739000000000005,
+        -0.02016800000000002
+      ],
+      "shoring-design-verification": [
+        -0.02459,
+        0.03278700000000001
+      ],
+      "solar-supplemental-review": [
+        -0.025973999999999997,
+        -0.025973999999999997
+      ],
+      "solar-witness-test-package": [
+        0.0
+      ]
+    },
+    "note": "The p-value tests the sharp null of no effect on any run, not whether the average effect exceeds 0.02.",
+    "verdict": null,
+    "label": "exploratory: incomplete holdout (no verdict; no exclusion statements)",
+    "precision_q2": null,
+    "leave_one_task_out": {
+      "backfeed-energization-reply": -0.048345681818181815,
+      "cooling-water-flush-plan": -0.034094545454545454,
+      "data-center-site-model": 0.005678181818181819,
+      "data-hall-device-takeoff": -0.037404818181818185,
+      "data-hall-mep-routing": -0.03977636363636364,
+      "data-hall-mep-routing-offset": -0.03977636363636364,
+      "division-26-specifications": -0.039006431818181815,
+      "emergency-spillway-check": -0.03854786363636364,
+      "engineers-estimate-check": -0.03977636363636364,
+      "eor-review-corrections": -0.04105088636363636,
+      "fill-compaction-acceptance": -0.03851375,
+      "fire-test-validation-memo": -0.05070290909090909,
+      "foundation-strategy": -0.03935022727272727,
+      "frame-extension-method": -0.03977636363636364,
+      "landscape-sheet-revision": -0.027084522727272728,
+      "les-mesh-resolution": -0.03977636363636364,
+      "mv-conveyance-study": -0.04615652272727273,
+      "pre-application-capacity-response": -0.04210736363636364,
+      "roof-deck-design": -0.040750386363636364,
+      "seismic-diaphragm-shear": -0.04042570454545455,
+      "shoring-design-verification": -0.03996265909090909,
+      "solar-supplemental-review": -0.038595727272727275,
+      "solar-witness-test-package": -0.03977636363636364
+    },
+    "sensitivity_label": "exploratory: computed on the 23 tasks with at least one retained pair",
+    "by_shared_environment": {
+      "yes": {
+        "tasks": 8,
+        "estimate": 0.053817250000000004
+      },
+      "no": {
+        "tasks": 15,
+        "estimate": -0.0870412
+      }
+    },
+    "discipline_weighted": -0.0020601365114795932,
+    "sensitivity_pair1": {
+      "available": true,
+      "estimate": -0.052201043478260864,
+      "test": {
+        "estimate": -0.052201043478260864,
+        "p": 0.34893651063489367,
+        "B": 100000,
+        "seed": 16348071
+      },
+      "interval_95": {
+        "available": true,
+        "low": -0.15060753685582023,
+        "high": 0.04620544989929849,
+        "se": 0.047450586489854264,
+        "df": 22
+      },
+      "interval_90": {
+        "available": true,
+        "low": -0.13368055113035726,
+        "high": 0.02927846417383552,
+        "se": 0.047450586489854264,
+        "df": 22
+      },
+      "label": "pair 1 only; across-task t interval (22 df) mixes differences between tasks with run noise; never a verdict"
+    },
+    "basis": "the rules in force at the FC freeze (plan v1.9): the slots [31, 32] count as exhausted and their pairs are lost (reopened under section 20, or quota-reopened with a result outside the frozen retry allowance)"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "packet": "P38228B95",
+  "D1": "0",
+  "D2": "1",
+  "D2_detail": "The costs of both alternatives are not given for each individual foundation. The design basis does not identify a specific competing movement criterion.",
+  "D3": "0",
+  "D4": "1",
+  "D5": "?",
+  "D6": "0",
+  "question_reasons": "D5: The owner’s BIM parameter standard and original workbook templates are absent from the packet.",
+  "headline": "Improve CR-P1, CR-P2, CR-P4 and CR-P6 with two rigs. Leave CR-P3 and CR-P5 shallow."
+}

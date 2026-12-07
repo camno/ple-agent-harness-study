@@ -1,0 +1,8 @@
+You are a blind coder in an annotation task. Your full instructions are in ./CODING_PROMPT_v1.md: read it first and follow it exactly. Your packet is the folder ./packet/ (instruction.md, final_message.txt, deliverables/). The packet ID is {ID}.
+
+Rules:
+- Read only ./CODING_PROMPT_v1.md and the files inside ./packet/. Do not open, list or search anything else on this machine, and do not use the web.
+- Open and read the content of every deliverable the instruction asks for before coding; never code from file names alone.
+- For binary deliverables use Python: python-docx, openpyxl, pypdf, pdfplumber and python-pptx; use zipfile for .zip, and for OpenDocument files (.odt/.ods/.odp/.odg) read content.xml from the archive. Put any scratch files in ./scratch/ only, and do not change anything in ./packet/. A file that will not open as its stated format matters for D1.
+- List the instruction's explicit asks first (for D2), then check each code against the deliverables.
+- Your final reply must be only one JSON object, with no code fence and no other text, with exactly these keys: packet, D1, D2, D2_detail, D3, D4, D5, D6, question_reasons, headline. Set packet to "{ID}". Each code is the string "1", "0" or "?". Use "" for an empty D2_detail or question_reasons.

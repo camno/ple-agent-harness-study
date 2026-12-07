@@ -1,0 +1,12 @@
+{
+  "packet": "P4214D955",
+  "D1": "0",
+  "D2": "0",
+  "D2_detail": "",
+  "D3": "0",
+  "D4": "1",
+  "D5": "?",
+  "D6": "0",
+  "question_reasons": "D5: The packet lacks the referenced schemas, workbook template, and continuation-sheet sample needed to verify form.",
+  "headline": "Issue BP-2 as Amendment 0003 and reissue BP-3 before advertisement."
+}

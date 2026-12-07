@@ -1,0 +1,12 @@
+{
+  "packet": "P4BEE7EEB",
+  "D1": "0",
+  "D2": "1",
+  "D2_detail": "The constraint register omits the applied cost-plan rates and the 2% regularisation reaction limit.",
+  "D3": "0",
+  "D4": "1",
+  "D5": "1",
+  "D6": "0",
+  "question_reasons": "",
+  "headline": "One semi-rigid zone with 18-gage deck, 36/9 fasteners, and four SCREW-10 sidelap connectors per span."
+}

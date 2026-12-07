@@ -1,0 +1,12 @@
+{
+  "packet": "P3580441E",
+  "D1": "0",
+  "D2": "1",
+  "D2_detail": "Acceptance matrix omits rinse clarity and suspended solids and turnover sulfate-reducing bacteria. The constraint register lacks an entry for the applied SW-02 makeup-water inputs. The safety section omits container labeling procedures.",
+  "D3": "0",
+  "D4": "1",
+  "D5": "1",
+  "D6": "0",
+  "question_reasons": "",
+  "headline": "Retain and top up all eight circuits, with turnover on Day 25."
+}

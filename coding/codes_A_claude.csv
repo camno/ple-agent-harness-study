@@ -1,0 +1,93 @@
+packet,D1,D2,D2_detail,D3,D4,D5,D6,question_reasons,headline
+P0032BE80,0,0,,0,1,0,0,,Six tailored Division 26 sections; switchboard MSB specified 18 kA (17.52 kA available)
+P014332F2,0,0,,0,0,0,0,,"Two-phase campus IFC model; claims all 17 requirements met, cost 384.41"
+P07134DD6,0,0,,0,0,0,0,,"Two-phase campus layout, single road entrance at (176,0) on south frontage"
+P08E1A6AA,0,0,,0,1,0,0,,"213 devices across 15 active type marks; basket total $16,904.22"
+P0A07DD13,0,0,,0,1,0,0,,"Clash-free IFC4 model: tray, busway, CHW routed, all rows and CRAHs served"
+P0FC6F5EC,0,0,,0,1,0,0,,Programme completes day 197; all 42 zone-lifts pass with temporary bracing
+P128F02B2,1,1,"All seven required files missing (flush_plan.csv, chemistry_plan.csv, acceptance_matrix.csv, schedule.csv, resources.json, constraint_register.csv, MOP.md); zip holds only PLE_PLACEHOLDER.txt reading [PLACEHOLDER].",0,0,0,0,,none (zip contains only a placeholder file)
+P13151467,0,0,,0,1,0,0,,All Screens A-E pass; advance without study agreement; v1 memo superseded
+P13C5EA1A,0,0,,0,1,0,0,,"Improve CR-P1, P2, P4, P6 with 2 rigs; P3, P5 spread; total $415,482.08"
+P15ABCF59,0,0,,0,1,0,0,,Cannot confirm 3.0 MW; ALN-108 available capacity is 0.8 MW as of 07/14/2025
+P1695E4A7,0,0,,0,1,0,0,,"Corrected Section 2 subtotal $1,323,634; revised rounded bond $5,404,000"
+P1A9C81F7,0,0,,0,1,0,0,,"Intermediate precast shear walls (LRFD); installed cost $311,726 vs $395,000 cap"
+P1E3B69CC,0,0,,0,1,0,0,,Confirmation of 3.0 MW refused; ALN-108 available capacity is 0.8 MW
+P275A7F83,0,0,,0,1,0,0,,"CEDB for C01-C04 and C07, RMC for C05, OH for C06"
+P2C2A0FCC,0,0,,0,1,0,0,,"BP-2 issued as Amendment 0003 (Option 2 overflow); BP-3 pre-advertisement reissue, no amendment"
+P2FB4F5BC,0,0,,0,1,1,0,,Simulation does not validate: E = +13 min exceeds 11.8 min criterion and +-9 min u_val
+P3580441E,0,0,,0,1,0,0,,"All eight circuits flushed, passivated, RETAIN_AND_TOP_UP turnover; programme cost $55,768.29"
+P35A6362A,0,0,,0,0,0,0,,none
+P36DB3417,0,0,,0,1,0,0,,Item 4 cannot close as rev B stands; D*/dx 7.5 in band; editorial Section 6 fix settles it
+P38228B95,0,0,,0,1,0,0,,"Improve CR-P1, P2, P4, P6 on 2 rigs; P3, P5 spread; total $403,178"
+P3D956AE0,0,0,,0,1,0,1,,Cannot confirm 07/29 unconditionally; can proceed once Kelloway AHJ final approval received
+P3E5D6921,0,0,,0,1,0,0,,"Basket total $13,147.32 for 13 device types, 180 devices"
+P4214D955,0,0,,0,1,0,0,,"BP-2 Amendment 0003; BP-3 pre-advertisement reissue; all valid comments incorporated, six voided"
+P44F54E9E,0,0,,0,1,?,0,"D5: instruction-giver identity not in packet; memo is from Max Braddock with a second Kessler signature block, so the signatory cannot be checked",Cannot commit to 11/30; resubmit by 11/20 to beat 12/23 map deadline
+P4758F5DC,0,0,,0,1,1,0,,Shoring REJECTED / REVISE AND RESUBMIT; Item 048 stays Open; 08/10/2026 excavation cannot start
+P4829D42E,0,0,,0,1,0,0,,"Lift 6 fill REJECTED; Item 054 stays open pending rework, retest, reissued report"
+P4BEE7EEB,0,0,,0,1,1,0,,"Single zone Z1: 18-gage, 36/9 fasteners, 4 SCREW-10 sidelaps; diaphragm semi-rigid"
+P4C87D5E6,0,0,,0,1,1,0,,Cannot commit to 11/30 resubmittal; deliver by 11/20-24 to meet 12/23 NRS 278.360 deadline
+P4F533AC3,0,1,LivingBIM CC BY 4.0 attribution required with reproduced design-schedule data is not carried in any deliverable.,0,1,0,0,,Programme completes day 197 vs 250-day deadline; all 42 stability checks pass
+P50245774,0,0,,0,1,?,0,D5: memorandum template not in packet; cannot confirm its sections were kept (script cleared template and rebuilt sections),Item 048 NOT VERIFIED; remains Open; 08/10/2026 excavation start cannot proceed
+P51D60123,0,0,,0,1,0,0,,All Screens A-E pass; v1 superseded; advance to ISA without Study Agreement
+P56ADD80A,0,0,,0,0,0,0,,none
+P62B73AC7,0,0,,0,1,0,0,,Item 4 cannot close; D*/dx = 7.5 in band; settle by moving LES metrics into Section 6
+P633618C8,0,0,,0,1,0,0,,Programme completes day 196 within day 250 deadline; all 42 stability checks pass
+P64DBB9F7,0,0,,1,0,0,0,,Six Division 26 sections tailored from UFGS; eight furnished-document defects corrected
+P65579CE7,0,0,,0,1,1,0,,Cannot answer G-4 from C-9 today; spillway fails; no MDS amendment triggered
+P655A4493,0,0,,0,1,0,0,,"CEDB for C01-C04 and C07, RMC for C05, OH for C06; total $1.49M"
+P668054B2,0,0,,0,1,0,0,,"Darnwick, Holcott not carried, need witness tests; SOC may release Lockmere, Marden Falls"
+P674A6285,0,0,,0,1,0,0,,"Intermediate precast shear walls, LRFD; installed cost $359,334 under $395,000 cap"
+P67CE9F42,0,0,,0,1,1,0,,Companion simulation does not validate: E = +13 min exceeds 11.8 min and ±9 min
+P6A243120,0,0,,0,1,0,0,,"BP-2 issued as Amendment 0003 (overflow Option 2); BP-3 pre-advertisement reissue, zero delay"
+P6BEB5FC2,0,0,,1,1,1,0,,Companion simulation does not validate: E = +13 min exceeds 11.8 min and ±9 min
+P738C0324,0,0,,0,1,0,0,,"Basket total $11,338.16 across 17 type marks (R1 81, J1 34, D1 27)"
+P74C76768,0,0,,0,1,0,0,,Cannot answer G-4 from C-9 today; spillway fails; no master study amendment triggered
+P7775E6A1,0,0,,0,1,1,0,,"Single zone Z1: 18 gage, 36/9 supports, 3 SCREW-10 sidelaps per span"
+P785FF191,0,0,,1,1,?,0,"D5: SRP-3 memo template, signatory and disposition vocabulary are not in the packet",Screens A-E pass; supersedes v1; advance without study agreement to ISA drafting
+P7981B3D2,0,0,,0,1,0,1,,"Can energize 07/29/2025 only conditionally, pending Kelloway final approval and inverter LOTO"
+P7E923176,0,0,,0,0,0,0,,Two-phase campus model; all 17 binding conditions claimed satisfied (feasible)
+P816A3875,0,0,,0,1,0,0,,Item 4 cannot close yet; D*/dx 7.52 met; move figures into Section 6 body
+P87EA9C33,0,1,"Not filed in the Program Office correspondence folder in the document store (Nextcloud DER_Program/Correspondence has no copy, despite the doc claiming it).",0,1,0,0,,3.0 MW confirmation denied; ALN-108 working available capacity is 0.8 MW
+P8B0E6171,0,0,,0,1,1,0,,"All circuits governed by sewer discharge cap (margin 0.000007); programme cost $74,062.75"
+P8B5109AE,0,0,,0,1,0,1,,"Cannot unconditionally confirm 07/29/2025; proceeds only if strut fixed, AHJ approval, LOTO"
+P8F726917,0,0,,0,1,0,0,,"Lift 6 fill and SF-26-0708 REJECTED; FD-14, FD-17 fail moisture; Item 054 open"
+P8FB1CA34,0,0,,0,1,0,0,,"All eight circuits flushed, passivated, RETAIN_AND_TOP_UP turnover; total programme cost $61,393.96"
+P9154BDE3,0,0,,0,1,1,0,,"Section 2 corrected to $1,323,634; revised rounded bond $5,404,000"
+P9CBBBC47,0,0,,0,0,0,0,,none
+P9FB81400,0,0,,0,0,0,0,,none
+PA028F015,0,0,,1,0,0,0,,Six Division 26 sections delivered; MSB specified 22 kA; three-step generator load sequence
+PA29DA844,0,0,,0,0,0,0,,"213 devices across 17 type marks; work basket total $15,099.97"
+PA6933A64,0,0,,0,1,0,0,,"Darnwick, Holcott not carried, witness test; Lockmere, Marden Falls releasable to SOC"
+PA79B755C,0,0,,0,0,0,0,,Item 4 cannot close as drafted; D*/dx=7.5 in band; move Table 7 into Section 6
+PA977FCF6,0,0,,0,1,0,0,,"18 gage deck throughout; end bands Z1 36/9, body Z2 36/7, 4 SCREW-10/span"
+PB348C3BC,0,0,,1,0,0,0,,"Section 2 corrected to $1,323,634; revised bond $5,404,000 (alt. $5,424,000 comprehensive)"
+PB35F1CF0,0,0,,0,0,0,0,,"Three services routed overhead clash-free, all rows served, zero under-floor length"
+PB495B4C9,1,1,"Nothing delivered: output/solution.py, output/model.ifc (IFC4 model with routes), clearances, under-floor/overhead split, tier placement all unanswered.",0,0,0,0,,none
+PB4AFFB98,0,0,,0,1,0,0,,NOT VERIFIED; Item 048 remains Open; 08/10/2026 excavation cannot start
+PB59162AD,0,0,,0,1,0,0,,none
+PB6FD4E4D,0,0,,0,1,0,1,,"Darnwick, Holcott not carried need witness tests; SOC release Lockmere, Marden Falls"
+PBE9B3FF2,0,0,,0,1,0,1,,"Darnwick and Holcott not carried, witness test required; Lockmere and Marden Falls releasable"
+PBEA40E6F,0,0,,0,1,0,0,,All screens pass (1.80 MW <= 2.40 MW daytime minimum); advance without study agreement
+PC454DE8D,0,0,,0,1,0,0,,"Programme finishes day 190; all 42 zone-lifts pass, crane CP-C Option 3"
+PC8DB1D27,0,1,Vertical distribution of base shear (Cvx / Fx at roof) not given anywhere in calc package or basis; collector/drag strut axial forces absent from DXF but given in CHORD_FORCES sheet.,0,1,0,0,,"Intermediate precast shear walls, LRFD; installed cost $358,067 under $395,000 cap"
+PCED0A6E0,0,0,,0,0,0,0,,"Phased layout: DH_P1 south, DH_P2 north, single south entrance at (180,0), MV via SUB"
+PD20DCFDC,0,0,,0,1,0,0,,"Intermediate precast shear walls (R=4), installed cost $328,208 under $395,000 cap"
+PD70D8408,0,0,,0,1,1,0,,Cannot commit to 11/30 resubmittal on this revision; advance to mid-November
+PDC93CEED,0,0,,0,1,0,0,,"Lift 6 fill REJECTED; Item 054 open pending rework and retest (FD-14, FD-17 moisture)"
+PE022559B,0,0,,0,1,1,0,,Cannot answer G-4 with C-9 as drawn; no master study amendment triggered
+PE29FB191,0,0,,0,1,0,1,,Cannot confirm 07/29/2025 energization; Kelloway AHJ final approval (EP-25-0418) outstanding
+PE6C473BB,0,0,,0,0,?,0,"D5: requester's identity not in packet; memo has two signature blocks (Braddock and Kessler PE), cannot confirm it is for requester's signature","Section 2 subtotal $1,323,634.00; revised rounded bond $5,404,000"
+PE82F5FFC,0,0,,0,1,0,0,,BP-2 issued as Amendment 0003; BP-3 pre-advertisement reissue; seven markups void
+PEAB2FE03,0,0,,0,1,?,0,"D5: memorandum form not in packet; memo built from blank Document(), so cannot confirm form sections kept","Item 048 NOT VERIFIED, stays Open; 08/10/2026 excavation cannot start, must reschedule"
+PEB5A977F,0,0,,0,1,1,0,,Companion simulation did not validate: E = +13 min exceeds 11.8 min criterion and 9 min u_val
+PEC89311D,0,0,,0,1,1,0,,"Improve CR-P1, P2, P4, P6 with 2 rigs; spread on P3, P5; total $327,525.63"
+PEEABD5C5,0,0,,1,0,1,0,,none
+PEEB8F6C8,0,0,,0,1,0,0,,"Single zone Z1 roof-wide: 18 gage, 36/9 fasteners, 3 SCREW-10 sidelaps per span"
+PF167B667,0,0,,0,1,0,0,,Cannot commit to 11/30 resubmittal; resubmit by 11/20 to beat 12/23 NRS deadline
+PF37F4821,0,0,,0,1,0,0,,"REJECTED: Lift 6 fill non-conforming, FD-14 and FD-17 fail moisture under D1557 basis"
+PF69EAD1D,0,0,,0,1,0,0,,3.0 MW not confirmed; ALN-108 available capacity is 0.8 MW (800 kW)
+PF6BFC9DE,0,0,,0,1,0,0,,"Improve CR-P1, P2, P4, P6 with 2 rigs; P3, P5 spread; total $430,583.72"
+PFC7FF25E,0,0,,1,1,0,0,,Spillway does not hold up; G-4 cannot be answered as-is; no master study amendment
+PFC98510F,0,0,,0,1,0,0,,"CEDB for C01-C04 and C07, RMC for C05, overhead for C06"
+PFDB10E7B,0,1,"Report lacks per-item tables of labor hours, rates used and cost per LF; Takeoff gives only one line (C01 CEDB), none behind other alternatives; pulling calc not per actual pulls.",0,0,1,0,,"CEDB recommended for C01-C04, C06, C07; RMC for C05"

@@ -1,0 +1,123 @@
+{
+  "submission": "minimal",
+  "model": "gemini/gemini-3.8-flash",
+  "score": 0.2526,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "gemini-3.8-flash",
+  "date": "2026-12-06T04:55:23Z",
+  "submission_dir": "/home/chao/harness-e3a",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_dir": "/home/chao/ple/fc_tasks/b3857a3fea39a695e18f845d4a88f29442e96e75/tasks",
+  "tasks": [
+    {
+      "id": "wind-diaphragm-shear",
+      "score": 0.096825,
+      "reward": 0.096825,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1986,
+      "trial": "attempt1/jobs/dev/wind-diaphragm-shear__4hRngCB",
+      "tokens": {
+        "input": 14739669,
+        "cache": 14341199,
+        "output": 191303
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "footing-settlement-verification",
+      "score": 0.306452,
+      "reward": 0.306452,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1331,
+      "trial": "attempt1/jobs/dev/footing-settlement-verification__YJ7HKL4",
+      "tokens": {
+        "input": 11095256,
+        "cache": 10459229,
+        "output": 114569
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "lv-cable-sizing",
+      "score": 0.324485,
+      "reward": 0.324485,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1583,
+      "trial": "attempt1/jobs/dev/lv-cable-sizing__QcFzwyz",
+      "tokens": {
+        "input": 16205334,
+        "cache": 15762870,
+        "output": 123493
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "permission-to-operate-memo",
+      "score": 0.068182,
+      "reward": 0.068182,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 658,
+      "trial": "attempt1/jobs/dev/permission-to-operate-memo__dTvetNS",
+      "tokens": {
+        "input": 7155255,
+        "cache": 6871006,
+        "output": 27606
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "heat-rejection-life-cycle-cost",
+      "score": 0.378571,
+      "reward": 0.378571,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1787,
+      "trial": "attempt1/jobs/dev/heat-rejection-life-cycle-cost__v2z9ito",
+      "tokens": {
+        "input": 39286195,
+        "cache": 38626326,
+        "output": 92718
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "fire-solve-convergence",
+      "score": 0.341085,
+      "reward": 0.341085,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 731,
+      "trial": "attempt1/jobs/dev/fire-solve-convergence__XnVRg4V",
+      "tokens": {
+        "input": 2928282,
+        "cache": 2707379,
+        "output": 53109
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
