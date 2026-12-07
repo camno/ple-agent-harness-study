@@ -1,13 +1,15 @@
 import json, csv
+import pathlib
+ROOT=pathlib.Path(__file__).resolve().parents[2]  # the study repo checkout
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager as fm
 for f in fm.findSystemFonts():
     if "Inter" in f: fm.fontManager.addfont(f)
 plt.rcParams.update({"font.family":"Inter","font.size":11,"axes.edgecolor":"#bdbdbd","xtick.color":"#666666","ytick.color":"#191919"})
-r=json.load(open('/home/claude/partA/fc_part_a_report.json')); runs={v['seq']:v for v in r['runs'].values()}
-rows=list(csv.DictReader(open('/home/claude/partA/codes_A_joined.csv')))
-pilot=json.load(open('/home/claude/fig/art_pilot_results.json'))
+r=json.load(open(ROOT/'partA'/'fc_part_a_report.json')); runs={v['seq']:v for v in r['runs'].values()}
+rows=list(csv.DictReader(open(ROOT/'coding'/'codes_A_joined.csv')))
+pilot=json.load(open(ROOT/'artifacts_run'/'results.json'))
 n={'E0':46,'E3a':46}; cnt={a:{} for a in n}
 labels=[('D1','D1 no gradable deliverable'),('D2','D2 explicit ask left unanswered'),('D3','D3 alternative answers where one is asked'),('D4','D4 number or input, neither source nor working shown'),('D5','D5 form, terms or sections not as specified'),('D6','D6 content on an excluded matter')]
 def add(a,k): cnt[a][k]=cnt[a].get(k,0)+1
@@ -44,4 +46,4 @@ bx.set_title("6 pilot tasks: submitted E3a artifact run, score (all delivered; D
 fig.text(0.01,0.975,"E3a runs left more asks unanswered and departed from the specified form more often",fontsize=14,color=INK,ha="left",va="top",weight="semibold")
 fig.text(0.01,0.935,"All 29 dev tasks. A run can carry several codes; D5 was also coded undecided in 3 E0 and 2 E3a runs.",fontsize=9.8,color=INK2,ha="left",va="top")
 fig.text(0.01,0.012,"Coded blind to arm by fresh Claude agents (one packet exposed an arm cue); Codex second-coded 23 packets, kappa 0.22–0.50;\ndisagreements adjudicated blind. Pilot scores are single E3a runs from Dec 6, outside the trial.",fontsize=8.3,color=INK2)
-fig.savefig("fig3_failure_breakdown.png"); print(cnt)
+fig.savefig(ROOT/"figures"/"fig3_failure_breakdown.png"); print(cnt)

@@ -1,11 +1,13 @@
 import json, statistics as st
+import pathlib
+ROOT=pathlib.Path(__file__).resolve().parents[2]  # the study repo checkout
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager as fm
 for f in fm.findSystemFonts():
     if "Inter" in f: fm.fontManager.addfont(f)
 plt.rcParams.update({"font.family":"Inter","font.size":11,"axes.edgecolor":"#bdbdbd","axes.labelcolor":"#191919","xtick.color":"#666666","ytick.color":"#666666"})
-r=json.load(open('/home/claude/partA/fc_part_a_report.json'))
+r=json.load(open(ROOT/'partA'/'fc_part_a_report.json'))
 runs=r['runs']; b=r['cost_holdout']['base']
 tasks=sorted(b['task_means_new'])
 sc=lambda t,a: st.mean(runs[f"{t}|{p}|{a}"]['score'] for p in (1,2))
@@ -24,7 +26,7 @@ ax.annotate(f"E0 mean\n${m0[0]:.2f}, {m0[1]:.3f}",m0,xytext=(m0[0]*1.35,m0[1]+0.
 ax.annotate(f"E3a mean\n${m3[0]:.2f}, {m3[1]:.3f}",m3,xytext=(1.3,0.05),fontsize=10,color=INK,arrowprops=dict(arrowstyle="-",color=INK2,lw=0.8))
 t="data-center-site-model"
 ax.annotate("data-center-site-model:\nE0 1.0 on both pairs, E3a 0.0",E3[t],xytext=(E3[t][0]*1.6,0.5),fontsize=9.5,color=INK2,arrowprops=dict(arrowstyle="-",color=INK2,lw=0.8))
-ax.axvline(4.0,color="#bdbdbd",ls=(0,(4,3)),lw=1,zorder=0); ax.text(4.1,0.98,"SAP ceiling: $4.00 mean cost\nper run on each task",fontsize=9.5,color=INK2,va="top")
+ax.axvline(4.0,color="#bdbdbd",ls=(0,(4,3)),lw=1,zorder=0); ax.text(4.1,0.98,"SAP ceiling for E3a: $4.00\nmean cost per run on each task",fontsize=9.5,color=INK2,va="top")
 ax.set_xscale("log"); ax.set_xticks([0.25,0.5,1,2,4,8,16]); ax.set_xticklabels(["$0.25","$0.50","$1","$2","$4","$8","$16"])
 ax.set_xlim(0.2,18); ax.set_ylim(-0.05,1.05)
 ax.set_xlabel("Mean model cost per run (metered, log scale)"); ax.set_ylabel("Mean task score (2 runs)")
@@ -35,4 +37,4 @@ fig.text(0.01,0.975,"E3a costs about the same as E0 on the holdout and scores 0.
 fig.text(0.01,0.925,"23 holdout dev tasks, 2 runs per task and arm, Gemini 3.8 Flash; lines join each task's two arms; diamonds are equal-task means",fontsize=10,color=INK2,ha="left",va="top")
 fig.text(0.01,0.01,"Source: FC Part A report (fc 1.21). Cost = FC metered estimate: token counts at Flash list price (E3a: the larger of that and its own ledger); judge not included",fontsize=8.5,color=INK2)
 fig.subplots_adjust(top=0.86,bottom=0.12,left=0.08,right=0.98)
-fig.savefig("fig2_score_vs_cost.png"); print(m0,m3)
+fig.savefig(ROOT/"figures"/"fig2_score_vs_cost.png"); print(m0,m3)

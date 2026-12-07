@@ -14,7 +14,7 @@ digraph G {
       paths [label="1. Deliverable paths\nresolved from the instruction", fillcolor="#e3eefb", color="#257de0"];
       ckpt [label="2. Checkpoint after every tool call;\nroll back a broken write", fillcolor="#e3eefb", color="#257de0"];
       guard [label="3. Guards: $10 spend check before each call\n(Flash prices); no new calls after deadline − 10 min", fillcolor="#e3eefb", color="#257de0"];
-      fin [label="4. Finalizer on every exit path it can reach:\nrestores the last complete checkpoint,\nor writes a placeholder if none exists", fillcolor="#e3eefb", color="#257de0"];
+      fin [label="4. Finalizer on exit, when time and\ncontainer access allow: tries to restore the last\ncomplete checkpoint, else writes a placeholder", fillcolor="#e3eefb", color="#257de0"];
       paths -> ckpt -> guard -> fin [style=dashed, color="#257de0"];
     }
   }

@@ -38,7 +38,7 @@ Part A ran under the FC freeze made with plan v1.9. Plan v1.21 and tools fc 1.21
 - **Halts.** Slot 71 plus 21 later attempts (slots 72 to 92, attempt 1) were decided quota halts by recorded decision (`fc.py quota-decide`). All 22 slots were reopened and completed.
 - **Evidence.** For E0, the evaluator's "not started" outcome and the logged 402. For E3a, a model-error stop after at most one call with nothing metered.
 - **Slot 71.** E3a ran from 03:03:18 to 04:09:48 UTC, made 298 calls ($9.03 metered) and stopped on a model error. Slot 72, the E0 arm of the same pair, started in the same second and logged the 402 within 90 seconds. That timing supported the halt decision, but the error that ended slot 71 is not identified (R8, R22).
-- **Uncertainty.** E0's "not started" records rule out model output but not every harness action before exit (R20). The decisions are the investigator's judgement on bookkeeping evidence (R19).
+- **Uncertainty.** E0's logged refusals supported the halt decisions, but its "not started" records cannot exclude a single unrecorded model reply, other harness work or grading before the refusal (plan §28, R20). The decisions are the investigator's judgement on bookkeeping evidence (R19).
 - **Costs.** 18 $10 stand-ins were resolved to their known cost of $0: 8 pre-agent and 10 E3a halts.
 - **Phase stop.** It was recorded at 04:27 UTC: FC spend $301.14 (including $140 of stand-ins) plus the $40 reserve would pass $330. It stands, so phases 2 and 3 are cancelled. Had the frozen tools halted at the first 402, the FC ledger at the phase-2 gate was estimated at about $290 to $300 plus the $20 reserve, against $330, so phase 2 would most likely have run. Part B would still have been cancelled (about $320 plus the $40 reserve). Both estimates were made after the stop was known.
 
@@ -78,7 +78,7 @@ One task sets the sign of the mean. Removing data-center-site-model moves the es
 | Pair 1 only: across-task t interval, 22 df, 95% | −0.151 to +0.046 |
 | Pair 1 only: across-task t interval, 22 df, 90% | −0.134 to +0.029 |
 
-The pair-1 interval is the SD of the 23 pair-1 differences divided by √23. It mixes differences between tasks with run-to-run noise (plan §5).
+The pair-1 interval is the estimate ± t(22 df) × SE, where SE is the SD of the 23 pair-1 differences divided by √23. It mixes differences between tasks with run-to-run noise (plan §5).
 
 On data-center-site-model both arms delivered a complete, parseable IFC model, and none of the four packets received a D1–D6 flag. E3a's final messages claimed all 17 binding conditions were met. The grader's reason for scoring 0 is outside what this study reads: grader scripts and rubric files were never opened. Four tasks tie at exactly 0 on both pairs. Two of them, the data-hall routing tasks, scored 0 in every run of both arms.
 
